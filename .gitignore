@@ -1,0 +1,88 @@
+# -----------------------------------------
+# Python
+# -----------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# Byte-compiled / cache
+*.egg-info/
+*.egg
+*.bak
+
+# -----------------------------------------
+# Jupyter Notebooks
+# -----------------------------------------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# -----------------------------------------
+# Data (DO NOT COMMIT RAW OR PROCESSED DATA)
+# -----------------------------------------
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.zip
+
+# If you want to allow sample files:
+# !data/raw/sample.csv
+
+# -----------------------------------------
+# Models & ML Artifacts
+# -----------------------------------------
+/models/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# -----------------------------------------
+# Logs and Outputs
+# -----------------------------------------
+logs/
+*.log
+*.out
+
+# -----------------------------------------
+# Geospatial Files
+# -----------------------------------------
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+
+# -----------------------------------------
+# IDE / Editor Files
+# -----------------------------------------
+/.vscode/
+/.idea/
+*.swp
+
+# -----------------------------------------
+# System Files
+# -----------------------------------------
+.DS_Store
+Thumbs.db
+/data/
+
+# -----------------------------------------
+# Generated Reports / Figures (optional)
+# -----------------------------------------
+reports/figures/
+/notebooks/baseline_model.joblib
+/notebooks/sentiment_model/
+/notebooks/final_tokenizer/
+/notebooks/final_model/

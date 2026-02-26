@@ -1,0 +1,9 @@
+paths:
+  raw_second_part:
+    test_data: "data/raw/test_data.csv"
+    train_data: "data/raw/train_data.csv"
+    title_brand: "data/raw/title_brand.csv"
+
+train_test_split:
+  random_state: 42
+  test_size: 0.3
